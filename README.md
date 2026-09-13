@@ -61,6 +61,13 @@ without publishing the proprietary Sound Explorer Hub application code.
 
 The source payloads and FFmpeg build information match the verified 1.5.3
 companion byte for byte. Application dependency pins are unchanged.
-The final 1.5.4 portable package has not yet been built or accepted.
-Compare its exact binary inventory with these sources before distributing it;
-this source release does not certify a future portable build.
+The final 1.5.4 portable candidate has been built and its complete binary inventory
+verified. All 66 dependency EXE/DLL/PYD files match 1.5.3 byte for byte; only the
+application EXE changed. Packaged multimedia/FFmpeg runtime checks and the
+license/source audit passed. The maintainer reported no Malwarebytes detections
+for the final candidate. Manual audio/hardware acceptance remains pending.
+
+See [the exact artifact hashes and validation scope](VALIDATION_1.5.4.md).
+The published source archive is unchanged; its build-time acceptance note predates
+this validation update. This record applies only to the identified candidate and
+does not certify future builds or the absence of dependency vulnerabilities.
