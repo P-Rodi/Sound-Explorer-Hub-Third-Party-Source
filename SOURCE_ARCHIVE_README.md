@@ -1,13 +1,13 @@
-# Sound Explorer Hub 1.5.4 - Third-Party Source
+# Sound Explorer Hub 1.5.5 - Third-Party Source
 
 This archive contains corresponding and reference source material for the
-third-party components selected for the Sound Explorer Hub 1.5.4 Windows
+third-party components selected for the Sound Explorer Hub 1.5.5 Windows
 x64 portable package.
 
 It does not contain the proprietary Sound Explorer Hub application source.
 
-The dependency versions and upstream source payloads are unchanged from 1.5.3.
-This companion updates the release metadata and checksums for 1.5.4.
+The dependency versions and upstream source payloads are unchanged from 1.5.4.
+This companion updates the release metadata and checksums for 1.5.5.
 
 ## Layout
 
@@ -40,11 +40,3 @@ https://github.com/P-Rodi/Sound-Explorer-Hub-Third-Party-Source
 
 Sound Explorer Hub application source code is not covered by the licenses of
 these separate third-party components and is not included.
-
-## Validation status for 1.5.4
-
-The source payloads and FFmpeg build information match the verified 1.5.3
-companion byte for byte. Application dependency pins are unchanged.
-The final 1.5.4 portable package has not yet been built or accepted.
-Compare its exact binary inventory with these sources before distributing it;
-this source release does not certify a future portable build.
