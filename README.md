@@ -11,10 +11,10 @@ It does **not** contain the Sound Explorer Hub application source code.
 Each application release has a matching release here with the same version
 tag. For example:
 
-- application: `Sound_Explorer_Hub_v1.5.5.zip`
-- corresponding source: release tag `v1.5.5`
+- application: `Sound_Explorer_Hub_v1.5.6.zip`
+- corresponding source: release tag `v1.5.6`
 - source archive:
-  `Sound_Explorer_Hub_v1.5.5_Third_Party_Source.zip`
+  `Sound_Explorer_Hub_v1.5.6_Third_Party_Source.zip`
 
 Open
 [Releases](https://github.com/P-Rodi/Sound-Explorer-Hub-Third-Party-Source/releases)
@@ -27,11 +27,11 @@ contain optional files under licenses that were not enabled in the distributed
 binary; the manifest distinguishes those cases explicitly. Its structure is described in
 [RELEASE_ARCHIVE.md](RELEASE_ARCHIVE.md), while
 [SOURCE_COMPONENTS.json](SOURCE_COMPONENTS.json) records the exact upstream
-versions, URLs and checksums for release 1.5.5.
+versions, URLs and checksums for release 1.5.6.
 
-The 1.5.5 companion retains the same dependency versions and upstream source
-payloads as 1.5.4; its release metadata and internal checksums are updated.
-Archive SHA-256: `276eaac4e5eafdb9648026704159c462f240334aabd45a451fb6df2ecbd2210c`.
+The 1.5.6 companion retains the same dependency versions and upstream source
+payloads as 1.5.5; its release metadata and internal checksums are updated.
+Archive SHA-256: `0e81938f14844fc47d86463d2477015cd9d74fe06eeeb4af0750000ca0a39582`.
 
 ## Minimal FFmpeg build
 
@@ -57,4 +57,4 @@ each corresponding-source release archive.
 This repository is maintained to satisfy open-source distribution obligations
 without publishing the proprietary Sound Explorer Hub application code.
 
-The portable dependency inventory was verified against 1.5.4. See [the 1.5.5 verification record](VALIDATION_1.5.5.md).
+The portable dependency inventory was verified against 1.5.5. See [the 1.5.6 verification record](VALIDATION_1.5.6.md).
