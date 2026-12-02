@@ -1,13 +1,13 @@
-# Sound Explorer Hub 1.5.5 - Third-Party Source
+# Sound Explorer Hub 1.5.6 - Third-Party Source
 
 This archive contains corresponding and reference source material for the
-third-party components selected for the Sound Explorer Hub 1.5.5 Windows
+third-party components selected for the Sound Explorer Hub 1.5.6 Windows
 x64 portable package.
 
 It does not contain the proprietary Sound Explorer Hub application source.
 
-The dependency versions and upstream source payloads are unchanged from 1.5.4.
-This companion updates the release metadata and checksums for 1.5.5.
+The dependency versions and upstream source payloads are unchanged from 1.5.5.
+This companion updates the release metadata and checksums for 1.5.6.
 
 ## Layout
 
