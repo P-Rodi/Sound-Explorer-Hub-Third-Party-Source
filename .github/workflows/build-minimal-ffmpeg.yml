@@ -62,6 +62,18 @@ jobs:
             --extra-version="seh-minimal-${FFMPEG_VERSION_LABEL}" \
             --extra-ldflags="-static-libgcc"
 
+      - name: Verify effective FFmpeg configuration
+        working-directory: ffmpeg-source
+        shell: bash
+        run: |
+          set -euo pipefail
+          for setting in "GPL 0" "NONFREE 0" "SHARED 1" "STATIC 0"; do
+            grep -Fx "#define CONFIG_${setting}" config.h || {
+              echo "Missing or incorrect FFmpeg setting: CONFIG_${setting}"
+              exit 1
+            }
+          done
+
       - name: Build and install
         working-directory: ffmpeg-source
         run: |
@@ -96,6 +108,8 @@ jobs:
             "${FFMPEG_COMMIT}" |
             xz -T0 > "${GITHUB_WORKSPACE}/source-artifact/FFmpeg-${FFMPEG_COMMIT}.tar.xz"
 
+          configure_args="$(sed -n 's/^FFMPEG_CONFIGURATION=//p' ffmpeg-source/ffbuild/config.mak)"
+          test -n "${configure_args}"
           {
             echo "Sound Explorer Hub minimal FFmpeg build"
             echo "FFmpeg commit: ${FFMPEG_COMMIT}"
@@ -107,7 +121,7 @@ jobs:
             x86_64-w64-mingw32-gcc --version
             echo
             echo "Configure command:"
-            echo "./configure --prefix=install --pkg-config=false --cross-prefix=x86_64-w64-mingw32- --arch=x86_64 --target-os=mingw32 --enable-shared --disable-static --disable-debug --disable-doc --disable-ffplay --disable-ffprobe --disable-network --disable-autodetect --extra-version=seh-minimal-${FFMPEG_VERSION_LABEL} --extra-ldflags=-static-libgcc"
+            printf './configure %s\n' "${configure_args}"
           } > "${runtime}/BUILD_INFO.txt"
 
           {
@@ -121,9 +135,18 @@ jobs:
             done
           } > "${runtime}/PE_IMPORTS.txt"
 
+          # Confirm that the executable actually imports the packaged shared libraries.
+          imports="$(x86_64-w64-mingw32-objdump -p "${runtime}/bin/ffmpeg.exe" |
+            sed -n 's/^[[:space:]]*DLL Name: //p')"
+          for library in "${runtime}"/bin/*.dll; do
+            grep -Fxi -- "$(basename "${library}")" <<< "${imports}"
+          done
+
           (
             cd "${runtime}"
-            find . -type f -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS.txt
+            find . -type f ! -path './SHA256SUMS.txt' -print0 |
+              LC_ALL=C sort -z | xargs -0 sha256sum > SHA256SUMS.txt
+            sha256sum --check --strict SHA256SUMS.txt
           )
 
           cp .github/workflows/build-minimal-ffmpeg.yml "${GITHUB_WORKSPACE}/source-artifact/"

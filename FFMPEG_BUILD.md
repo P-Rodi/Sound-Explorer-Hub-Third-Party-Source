@@ -1,4 +1,4 @@
-# Reproducible minimal FFmpeg build
+# Minimal FFmpeg build for Windows x64
 
 ## Pinned source
 
@@ -29,8 +29,10 @@ muxer remain enabled. This covers the Sound Explorer Hub operations:
 - `aresample`, `asetrate`, `atempo`, `areverse` and `aformat` filters;
 - PCM signed 16-bit little-endian WAV output.
 
-The workflow records the exact compiler, source commit, configure output,
-binary hashes, and PE import list in the artifact.
+The workflow records the compiler, source commit, effective configure arguments,
+binary hashes, and PE imports. It checks the generated configuration and the
+DLLs imported by `ffmpeg.exe`. Compiler and system package updates can change
+binary hashes even when the FFmpeg source revision stays the same.
 
 ## Rebuilding
 
@@ -44,3 +46,17 @@ updated on the default branch.
 
 The resulting runtime folder contains only `ffmpeg.exe`, its FFmpeg shared
 DLLs, license texts, and build metadata.
+
+## Verifying a runtime
+
+In the extracted runtime folder, run `sha256sum --check --strict SHA256SUMS.txt`.
+New builds exclude the checksum list itself. The workflow also verifies the
+list before uploading its artifacts.
+
+The original minimal runtime distributed with 1.4.41, 1.4.43 and 1.5.2 through
+1.5.7 included an invalid self-entry in its nested FFmpeg checksum file.
+For those historical copies, run
+`grep -v '  \./SHA256SUMS\.txt$' SHA256SUMS.txt | sha256sum --check --strict`
+from `Sound Explorer Hub_Data/ThirdParty/FFmpeg`. The outer release checksums
+and the source ZIP checksums do not contain that self-entry. Version 1.4.42
+used a different FFmpeg configuration. Refer to the version-specific file map.
