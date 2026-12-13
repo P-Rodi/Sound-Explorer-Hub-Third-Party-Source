@@ -1,0 +1,402 @@
+{
+  "product": "Sound Explorer Hub",
+  "release": "1.5.7",
+  "files": [
+    {
+      "path": "PySide6/QtCore.pyd",
+      "sha256": "be52341a5df1f76ecca2fb1e94eb429dfa46f0b659ed6536f25119b565b21ea8",
+      "component": "PySide6 / Shiboken6",
+      "source_file": "pyside-setup-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/QtGui.pyd",
+      "sha256": "f0549716b10a8b4fbd5c6c041f36af215223809f919f4c4722d44cc199d5c593",
+      "component": "PySide6 / Shiboken6",
+      "source_file": "pyside-setup-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/QtMultimedia.pyd",
+      "sha256": "1be5cdd4670b8dfb2ed86ffee7c4bd252677951698e175ac7aa2f61d444f69b4",
+      "component": "PySide6 / Shiboken6",
+      "source_file": "pyside-setup-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/QtNetwork.pyd",
+      "sha256": "3953a86c9545ad8fa1cf1dec27085dd357838464cd6e2131c9963caad6234b67",
+      "component": "PySide6 / Shiboken6",
+      "source_file": "pyside-setup-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/QtWidgets.pyd",
+      "sha256": "85cb6c2181b4b09887a7d8507dd950844d1b8f74a9c4002c7b71169f75bf6fda",
+      "component": "PySide6 / Shiboken6",
+      "source_file": "pyside-setup-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/imageformats/qgif.dll",
+      "sha256": "8b8dea2abaed333f1fbbdf3c8867ceb6040722c88a1fb81ea451f8b8bc9e8ee0",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/imageformats/qicns.dll",
+      "sha256": "6a5aed435989d54234c16581e66f6a59137bfccd180565a217a8676bcda6dc8d",
+      "component": "Qt Image Formats",
+      "source_file": "qtimageformats-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/imageformats/qico.dll",
+      "sha256": "f81378dd51392ff0d3ae094d5e59dfc4fa664a0ef4d756d6ed40584f90af2758",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/imageformats/qjpeg.dll",
+      "sha256": "97af9ceaf3ebefefeb7aede27ae07b73ae1d2ed479427beebf61c58654361d43",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/imageformats/qtga.dll",
+      "sha256": "50f0e6ff9b7fca9386ccad52eb5e83466774e6282c9532b03b11e5a64951dffb",
+      "component": "Qt Image Formats",
+      "source_file": "qtimageformats-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/imageformats/qtiff.dll",
+      "sha256": "087a3425962e838c35c9073bdf8de13712466e9b9590717666af7839db068dba",
+      "component": "Qt Image Formats",
+      "source_file": "qtimageformats-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/imageformats/qwbmp.dll",
+      "sha256": "28a6447d44169acbf2eab38c475dc0aa9e32abb3f29f72257726497353b9bf63",
+      "component": "Qt Image Formats",
+      "source_file": "qtimageformats-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/imageformats/qwebp.dll",
+      "sha256": "3e2bf546a3885cbe3e2b64058b1c58377d3c8822f51b37ba967f61e8054d7719",
+      "component": "Qt Image Formats",
+      "source_file": "qtimageformats-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/multimedia/ffmpegmediaplugin.dll",
+      "sha256": "049c84e9f2c253f0aaa43f035002ac76b3fe59fc8d42c3d3015e2416bf6b4f5f",
+      "component": "Qt Multimedia",
+      "source_file": "qtmultimedia-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/multimedia/windowsmediaplugin.dll",
+      "sha256": "47b127205e89618a78962bd94596e568cc9b0f98ed6dee81c21aac35b7b5ea71",
+      "component": "Qt Multimedia",
+      "source_file": "qtmultimedia-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/platforms/qdirect2d.dll",
+      "sha256": "f099af483b0d71a6a028bc15ad98a407e4c820400e6626cdc8e66b5f5e4cfed2",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/platforms/qminimal.dll",
+      "sha256": "97d81b9ee7cbbeb68e46eefce24d4b929b7a24cc646cebe3d4d03e2734f97935",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/platforms/qoffscreen.dll",
+      "sha256": "426266e8ba0ea07c416616ad9973702fe126d4559cb2ee11e1c9bdbae85ba755",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/platforms/qwindows.dll",
+      "sha256": "54d736de022f707e9f7f555e4c9f9e993253cd5b0ee2364e6a9458c180828c42",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/styles/qmodernwindowsstyle.dll",
+      "sha256": "9af96b09ebaf7ff13e22c70bf69b9c3f226f069375d1a9f9efd63e944e43f5fb",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/tls/qcertonlybackend.dll",
+      "sha256": "45b9f59593a1567f7d6725ddfa53f667f8f26b7795b1e2d0e1080a4025bafc02",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/tls/qopensslbackend.dll",
+      "sha256": "c7222880a7defe7a5c84f5871cdc7e34df22f3de6646026683042fab5c22b561",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "PySide6/qt-plugins/tls/qschannelbackend.dll",
+      "sha256": "d09487a64be0e1d4545a8230e7fe05d163375610adf175407a6742944f16deb9",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "Sound Explorer Hub_Data/ThirdParty/FFmpeg/bin/avcodec-61.dll",
+      "sha256": "ed30cb0401ba4130043b85becd1003c5738cfc702346bf10ded788bfacf7b588",
+      "component": "FFmpeg",
+      "source_file": "FFmpeg-2aefd64d4840a8555016a59dd7ac826974a307fc.tar.xz"
+    },
+    {
+      "path": "Sound Explorer Hub_Data/ThirdParty/FFmpeg/bin/avdevice-61.dll",
+      "sha256": "4cd2685ffb05d570b29774be4426b2233d99323fa81546a05db6b83802103e80",
+      "component": "FFmpeg",
+      "source_file": "FFmpeg-2aefd64d4840a8555016a59dd7ac826974a307fc.tar.xz"
+    },
+    {
+      "path": "Sound Explorer Hub_Data/ThirdParty/FFmpeg/bin/avfilter-10.dll",
+      "sha256": "6c0d796a197cf2821e344c8b981101182c4e0d69823ac357dbca80332e2f3055",
+      "component": "FFmpeg",
+      "source_file": "FFmpeg-2aefd64d4840a8555016a59dd7ac826974a307fc.tar.xz"
+    },
+    {
+      "path": "Sound Explorer Hub_Data/ThirdParty/FFmpeg/bin/avformat-61.dll",
+      "sha256": "9e4961cd1c500551b6d5d376191810166d3f58b737c4635b6c563aa395c6d551",
+      "component": "FFmpeg",
+      "source_file": "FFmpeg-2aefd64d4840a8555016a59dd7ac826974a307fc.tar.xz"
+    },
+    {
+      "path": "Sound Explorer Hub_Data/ThirdParty/FFmpeg/bin/avutil-59.dll",
+      "sha256": "fe20e9bc22421fa454709bb3ba718b625aa503d96aafa3d7b5a98b5ad98bd04f",
+      "component": "FFmpeg",
+      "source_file": "FFmpeg-2aefd64d4840a8555016a59dd7ac826974a307fc.tar.xz"
+    },
+    {
+      "path": "Sound Explorer Hub_Data/ThirdParty/FFmpeg/bin/ffmpeg.exe",
+      "sha256": "782a4bb8a13f785f2a5b705f1185ab894302fe544df47ffd4f4bca22814d764f",
+      "component": "FFmpeg",
+      "source_file": "FFmpeg-2aefd64d4840a8555016a59dd7ac826974a307fc.tar.xz"
+    },
+    {
+      "path": "Sound Explorer Hub_Data/ThirdParty/FFmpeg/bin/swresample-5.dll",
+      "sha256": "6698772116543dca60b89811fb668eb3c9363aada39f274d60ee507640dd8847",
+      "component": "FFmpeg",
+      "source_file": "FFmpeg-2aefd64d4840a8555016a59dd7ac826974a307fc.tar.xz"
+    },
+    {
+      "path": "Sound Explorer Hub_Data/ThirdParty/FFmpeg/bin/swscale-8.dll",
+      "sha256": "c0cb069bb3cd2dac1671a589c5cb3a34f350b12302c47cebc0281f2e01a3654f",
+      "component": "FFmpeg",
+      "source_file": "FFmpeg-2aefd64d4840a8555016a59dd7ac826974a307fc.tar.xz"
+    },
+    {
+      "path": "_bz2.pyd",
+      "sha256": "4c2649dc69a8874b91646723aacb84c565efeaa4277c46392055bca9a10497a8",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "_ctypes.pyd",
+      "sha256": "35cdd122679041ebef264de5626b7805f3f66c8ae6cc451b8bc520be647fa007",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "_decimal.pyd",
+      "sha256": "384993b2b8cfcbf155e63f0ee2383a9f9483de92ab73736ff84590a0c4ca2690",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "_hashlib.pyd",
+      "sha256": "50daeb3985302a8d85ce8167b0bf08b9da43e7d51ceae50e8e1cdfb0edf218c6",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "_lzma.pyd",
+      "sha256": "f125a885c10e1be4b12d988d6c19128890e7add75baa935fe1354721aa2dea3e",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "_sqlite3.pyd",
+      "sha256": "728d21be4d47dd664caf9fa60c1369fe059bc0498edd383b27491d0dee23e439",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "avcodec-61.dll",
+      "sha256": "a3127f36742b58827411a561489505e38a8ccbcc6a3bc2f1ee58abfe700ced15",
+      "component": "FFmpeg supplied with Qt Multimedia",
+      "source_file": "ffmpeg-7.1.3.tar.xz"
+    },
+    {
+      "path": "avformat-61.dll",
+      "sha256": "bbacff3524c192eaf129dd6f838c0eee65abe56fe5109b9bede839a0823f8fa3",
+      "component": "FFmpeg supplied with Qt Multimedia",
+      "source_file": "ffmpeg-7.1.3.tar.xz"
+    },
+    {
+      "path": "avutil-59.dll",
+      "sha256": "615df5bb9903887b6f56a47f17fc169cd42753b9b9db7f162c74731c45612df6",
+      "component": "FFmpeg supplied with Qt Multimedia",
+      "source_file": "ffmpeg-7.1.3.tar.xz"
+    },
+    {
+      "path": "libcrypto-1_1.dll",
+      "sha256": "664c3e52f914e351bb8a66ce2465ee0d40acab1d2a6b3167ae6acf6f1d1724d2",
+      "component": "OpenSSL",
+      "source_file": null
+    },
+    {
+      "path": "libffi-7.dll",
+      "sha256": "f60dd9f2fcbd495674dfc1555effb710eb081fc7d4cae5fa58c438ab50405081",
+      "component": "libffi",
+      "source_file": null
+    },
+    {
+      "path": "msvcp140.dll",
+      "sha256": "0f885b509a685d2bbfa652fed26b5fb31d88fbdab0a978c641d1c7b8aa460aa9",
+      "component": "Microsoft Visual C++ runtime",
+      "source_file": null
+    },
+    {
+      "path": "msvcp140_1.dll",
+      "sha256": "bfad5aef4c63a669e3c140655cdfdf395b6c979b400a447bd5dcb65ed8826c3d",
+      "component": "Microsoft Visual C++ runtime",
+      "source_file": null
+    },
+    {
+      "path": "msvcp140_2.dll",
+      "sha256": "3ea06f0ee098b4823cb79599df3780e7f23cce52c19aac31d2a0d47efe33a5e9",
+      "component": "Microsoft Visual C++ runtime",
+      "source_file": null
+    },
+    {
+      "path": "pyside6.abi3.dll",
+      "sha256": "d4072be872b31f3748de5e6c28cb2976dafbf063d3ccfa38e5dabda29babcdaf",
+      "component": "PySide6 / Shiboken6",
+      "source_file": "pyside-setup-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "python3.dll",
+      "sha256": "8d5e09791b8b251676e16bdd66a7118d88b10b66ad80a87d5897fadbefb91790",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "python310.dll",
+      "sha256": "f281c2e252ed59dd96726dbb2de529a2b07b818e9cc3799d1ffa9883e3028ed8",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "qt6core.dll",
+      "sha256": "65fe6224b6c47a15b058738031d31dce9928c4d7a58e1b8db6434f6f5cddd702",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "qt6gui.dll",
+      "sha256": "cd071161ad325ff2de92b0e33d71334ef20712544796949623ce92dfb3957e90",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "qt6multimedia.dll",
+      "sha256": "dc32f2cbb90e42d4daa3215f24fb42f5396911379d7f10e89df8cf14a765760a",
+      "component": "Qt Multimedia",
+      "source_file": "qtmultimedia-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "qt6network.dll",
+      "sha256": "dfd0dd852274a5fe9b3c7d2dd9fffe7e2117d28c10fc862174d6675d42395177",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "qt6widgets.dll",
+      "sha256": "5a9f37dedd3dc5bcc1a4bb8ea919c49fc62df751a1450accc34379eb6710eab6",
+      "component": "Qt Base",
+      "source_file": "qtbase-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "select.pyd",
+      "sha256": "f1694ce82da997faa89a9d22d469bfc94abb0f2063a69ec9b953bc085c2cb823",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "shiboken6.abi3.dll",
+      "sha256": "47f4f9b44c95037565dd14f4be04f350f20c53c05483b750e0be867c39a7441e",
+      "component": "PySide6 / Shiboken6",
+      "source_file": "pyside-setup-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "shiboken6/Shiboken.pyd",
+      "sha256": "0e2c5318c5ac60a016a12230bbb1f6a9d990c45cbf4a7c4af24aefb5ab7dc40a",
+      "component": "PySide6 / Shiboken6",
+      "source_file": "pyside-setup-everywhere-src-6.11.1.tar.xz"
+    },
+    {
+      "path": "shiboken6/msvcp140.dll",
+      "sha256": "005f2324c7ff79bbe9a44992b0708abb4c871bd24bcc7a34aca5eab4439c1f4a",
+      "component": "Microsoft Visual C++ runtime",
+      "source_file": null
+    },
+    {
+      "path": "shiboken6/msvcp140_1.dll",
+      "sha256": "d878d7cb27187247a3ce1adfdf1f9b7b703e4429bc55f3e95284a43e80c10151",
+      "component": "Microsoft Visual C++ runtime",
+      "source_file": null
+    },
+    {
+      "path": "shiboken6/msvcp140_2.dll",
+      "sha256": "c0ab58670a2cebaad8e7ef1f57d8f684a43bdf1c39d20a032088425905802655",
+      "component": "Microsoft Visual C++ runtime",
+      "source_file": null
+    },
+    {
+      "path": "shiboken6/msvcp140_codecvt_ids.dll",
+      "sha256": "4e9bb9d03409f58dfd07e818c5c0735f24e07407d22858fd893452320de329bd",
+      "component": "Microsoft Visual C++ runtime",
+      "source_file": null
+    },
+    {
+      "path": "sqlite3.dll",
+      "sha256": "831ba87cb1a91d4581f0abbcc4966c6f4b332536f70cf481f609c44cc3d987c2",
+      "component": "SQLite",
+      "source_file": null
+    },
+    {
+      "path": "swresample-5.dll",
+      "sha256": "878e0fbf647dc8e6becb32dc031701b19dac8c9867192d571f0d72d02842f7ed",
+      "component": "FFmpeg supplied with Qt Multimedia",
+      "source_file": "ffmpeg-7.1.3.tar.xz"
+    },
+    {
+      "path": "swscale-8.dll",
+      "sha256": "2f21c52fd2eb73484b448666903c5eee1b4948d28239cb18d93428a989ed3ecc",
+      "component": "FFmpeg supplied with Qt Multimedia",
+      "source_file": "ffmpeg-7.1.3.tar.xz"
+    },
+    {
+      "path": "unicodedata.pyd",
+      "sha256": "9b22d93f4db077a70a1d85ffc503980903f1a88e262068dd79c6190ec7a31b08",
+      "component": "CPython",
+      "source_file": "Python-3.10.0.tgz"
+    },
+    {
+      "path": "vcruntime140.dll",
+      "sha256": "e1d6f78a72836ea120bd27a33ae89cbdc3f3ca7d9d0231aaa3aac91996d2fa4e",
+      "component": "Microsoft Visual C++ runtime",
+      "source_file": null
+    },
+    {
+      "path": "vcruntime140_1.dll",
+      "sha256": "04e7ccbdcad7cbaf0ed28692fb08eab832c38aad9071749037ee7a58f45e9d7d",
+      "component": "Microsoft Visual C++ runtime",
+      "source_file": null
+    }
+  ]
+}

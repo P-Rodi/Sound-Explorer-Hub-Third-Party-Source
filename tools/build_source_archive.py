@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import zipfile
 from pathlib import Path
@@ -35,6 +36,33 @@ def copy_verified_sources(manifest_path: Path, downloads: Path, output: Path) ->
                 f"SHA-256 mismatch for {filename}: expected {expected}, got {actual}"
             )
         shutil.copy2(source, sources / filename)
+
+
+def verify_binary_map(manifest: dict, mapping: dict) -> None:
+    """Make the source map and upstream inventory agree before packaging."""
+    for key in ("product", "release"):
+        if not manifest.get(key) or mapping.get(key) != manifest[key]:
+            raise ValueError(f"Source map {key} mismatch")
+    components = {c["name"]: c["source_file"] for c in manifest["components"]}
+    if len(components) != len(manifest["components"]):
+        raise ValueError("Duplicate source component")
+    seen = set()
+    image_plugins = {"qicns.dll", "qtga.dll", "qtiff.dll", "qwbmp.dll", "qwebp.dll"}
+    for item in mapping["files"]:
+        path = item["path"]
+        if not path or path.casefold() in seen or not re.fullmatch("[0-9a-f]{64}", item["sha256"]):
+            raise ValueError(f"Invalid or duplicate binary record: {path}")
+        seen.add(path.casefold())
+        component = item["component"]
+        if Path(path).name.lower() in image_plugins and component != "Qt Image Formats":
+            raise ValueError(f"Incorrect Qt Image Formats mapping: {path}")
+        if item["source_file"] is None:
+            if component not in {"Microsoft Visual C++ runtime", "SQLite", "OpenSSL", "libffi", "Mesa software OpenGL"}:
+                raise ValueError(f"Missing source for {path}")
+        elif components.get(component) != item["source_file"]:
+            raise ValueError(f"Missing or incorrect source for {path}")
+    if not seen:
+        raise ValueError("Empty binary source map")
 
 
 def write_hash_manifest(root: Path) -> None:
@@ -90,15 +118,22 @@ def main() -> int:
     args = parser.parse_args()
 
     repository = Path(__file__).resolve().parents[1]
+    manifest = repository / "SOURCE_COMPONENTS.json"
+    mapping = repository / "BINARY_SOURCE_MAP.json"
+    verify_binary_map(
+        json.loads(manifest.read_text(encoding="utf-8")),
+        json.loads(mapping.read_text(encoding="utf-8")),
+    )
     output = args.output_dir.resolve()
-    if output.exists():
-        shutil.rmtree(output)
-    output.mkdir(parents=True)
+    output.mkdir(parents=True, exist_ok=True)
+    if any(output.iterdir()):
+        parser.error("--output-dir must be empty to avoid mixing releases")
 
     copy_verified_sources(
         repository / "SOURCE_COMPONENTS.json", args.downloads.resolve(), output
     )
-    shutil.copy2(repository / "SOURCE_COMPONENTS.json", output)
+    shutil.copy2(manifest, output)
+    shutil.copy2(mapping, output)
     shutil.copy2(repository / "SOURCE_ARCHIVE_README.md", output / "README.md")
     shutil.copy2(repository / "LICENSE", output / "REPOSITORY_LICENSE.txt")
 

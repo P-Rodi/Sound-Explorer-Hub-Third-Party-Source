@@ -1,48 +1,42 @@
 # Sound Explorer Hub - Third-Party Source
 
-This public repository provides corresponding source, reproducible build
-information, notices, and checksums for LGPL/GPL components distributed with
-the proprietary **Sound Explorer Hub** Windows application.
+This repository provides upstream sources, build information and checksums
+for third-party components in the Sound Explorer Hub Windows distribution.
+The proprietary application source stays separate.
 
-It does **not** contain the Sound Explorer Hub application source code.
+## Download the sources
 
-## Release mapping
+For **Sound Explorer Hub 1.5.7**, download both files from the
+[matching release](https://github.com/P-Rodi/Sound-Explorer-Hub-Third-Party-Source/releases/tag/v1.5.7).
 
-Each application release has a matching release here with the same version
-tag. For example:
+1. [Original third-party sources](https://github.com/P-Rodi/Sound-Explorer-Hub-Third-Party-Source/releases/download/v1.5.7/Sound_Explorer_Hub_v1.5.7_Third_Party_Source.zip)
+2. [Qt Image Formats supplement and binary map](https://github.com/P-Rodi/Sound-Explorer-Hub-Third-Party-Source/releases/download/v1.5.7/Sound_Explorer_Hub_v1.5.7_Qt_Image_Formats_Supplement.zip)
 
-- application: `Sound_Explorer_Hub_v1.5.7.zip`
-- corresponding source: release tag `v1.5.7`
-- source archive:
-  `Sound_Explorer_Hub_v1.5.7_Third_Party_Source.zip`
+For other versions, see [downloads and SHA-256 checksums by version](SUPPLEMENTS.md).
+The supplements add the missing Qt Image Formats 6.11.1 sources for five
+plugins. All original archives and their checksums remain unchanged.
 
-Open
-[Releases](https://github.com/P-Rodi/Sound-Explorer-Hub-Third-Party-Source/releases)
-and download the archive matching the application version.
+## Identify the source of a library
 
-The source archive maps every covered binary to its source archive, version,
-distributed-binary licensing basis, complete-source licensing summary,
-original URL, and SHA-256 checksum. Complete upstream source archives may
-contain optional files under licenses that were not enabled in the distributed
-binary; the manifest distinguishes those cases explicitly. Its structure is described in
-[RELEASE_ARCHIVE.md](RELEASE_ARCHIVE.md), while
-[SOURCE_COMPONENTS.json](SOURCE_COMPONENTS.json) records the exact upstream
-versions, URLs and checksums for release 1.5.7.
+Find its exact relative path in [BINARY_SOURCE_MAP.json](BINARY_SOURCE_MAP.json).
+Use `source_file` to find the matching entry in [SOURCE_COMPONENTS.json](SOURCE_COMPONENTS.json).
+It includes the upstream version, source URL, archive checksum and licensing
+information. These two files on `main` describe the combined 1.5.7 downloads.
+For older versions use the map inside that version's supplement.
 
-The 1.5.7 companion retains the same dependency versions and upstream source
-payloads as 1.5.6. The release metadata and internal checksums have been updated.
-Archive SHA-256: `79abac77a6c5a91dd31e4178ae6be7567b6b7e17e6af0d740d075593c602172e`.
+The relative path distinguishes the FFmpeg libraries supplied with Qt
+Multimedia from the standalone command-line runtime. Entries with a null
+`source_file` identify separately supplied support libraries.
+See [archive structure](RELEASE_ARCHIVE.md) and the
+[1.5.7 verification record](VALIDATION_1.5.7.md).
 
 ## Minimal FFmpeg build
 
-Sound Explorer Hub uses a dedicated minimal FFmpeg build for decoding audio,
-generating waveforms, and exporting modified audio as PCM WAV. The build:
-
-- is based on an exact FFmpeg commit;
-- uses dynamic/shared FFmpeg DLLs;
-- enables no optional GPL or non-free components in the distributed binary;
-- uses no external codec libraries;
-- is built by the public GitHub Actions workflow in this repository.
+Sound Explorer Hub 1.5.7 uses a dedicated minimal FFmpeg build for decoding audio,
+generating waveforms, and exporting modified audio as PCM WAV. The public
+GitHub Actions workflow builds shared DLLs from a pinned FFmpeg commit with
+automatic library detection disabled. It uses no external codec libraries
+and leaves optional GPL and non-free components disabled.
 
 See [FFMPEG_BUILD.md](FFMPEG_BUILD.md) and
 [`.github/workflows/build-minimal-ffmpeg.yml`](.github/workflows/build-minimal-ffmpeg.yml).
@@ -56,5 +50,3 @@ each corresponding-source release archive.
 
 This repository is maintained to satisfy open-source distribution obligations
 without publishing the proprietary Sound Explorer Hub application code.
-
-The portable dependency inventory was verified against 1.5.6. See [the 1.5.7 verification record](VALIDATION_1.5.7.md).
