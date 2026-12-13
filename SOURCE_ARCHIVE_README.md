@@ -6,17 +6,19 @@ x64 portable package.
 
 It does not contain the proprietary Sound Explorer Hub application source.
 
-The dependency versions and upstream source payloads are unchanged from 1.5.6.
-This companion updates the release metadata and checksums for 1.5.7.
+This combined archive includes Qt Image Formats 6.11.1 for qicns, qtga,
+qtiff, qwbmp and qwebp. See the module's upstream sources and notices
+under src/3rdparty/libtiff and src/3rdparty/libwebp.
 
 ## Layout
 
-- `sources/` - upstream source archives;
+- `sources/` - upstream source archives
 - `build-information/ffmpeg/` - the exact FFmpeg build recipe, configuration
-  log and metadata used for the runtime shipped with the application;
+  log and metadata used for the runtime shipped with the application
 - `SOURCE_COMPONENTS.json` - component versions, distributed-binary licensing
   basis, complete-source licensing summaries, upstream locations and source
-  archive checksums;
+  archive checksums
+- `BINARY_SOURCE_MAP.json` - paths, component names, source filenames and binary hashes
 - `SHA256SUMS.txt` - SHA-256 checksums for all files in this archive.
 
 The minimal FFmpeg build can be reproduced with the workflow and instructions

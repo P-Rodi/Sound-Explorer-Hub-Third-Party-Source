@@ -34,6 +34,16 @@
       "notes": "Only the dynamically loaded Qt Base runtime components needed by the application are distributed. See the archive's upstream licensing files for per-file terms."
     },
     {
+      "name": "Qt Image Formats",
+      "version": "6.11.1",
+      "distributed_binary_license": "LGPL-3.0-only",
+      "source_tree_licenses": "LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only, with applicable third-party and per-file licenses",
+      "source_file": "qtimageformats-everywhere-src-6.11.1.tar.xz",
+      "source_url": "https://download.qt.io/archive/qt/6.11/6.11.1/submodules/qtimageformats-everywhere-src-6.11.1.tar.xz",
+      "sha256": "b2bf6c6845ac175ed7f819145483ba4676f617aaa6a5012c8efee63c8bbac413",
+      "notes": "Provides qicns, qtga, qtiff, qwbmp and qwebp. See the upstream license files and the libtiff and libwebp notices in the archive."
+    },
+    {
       "name": "Qt Multimedia",
       "version": "6.11.1",
       "distributed_binary_license": "LGPL-3.0-only",
@@ -101,5 +111,5 @@
       "sha256": "e2556bed8e005564a9f925bb7afa4002d82770d6b08825078b7697ab88ba1755"
     }
   ],
-  "validation_status": "Source archives and build payloads match the 1.5.5 release byte for byte."
+  "validation_status": "The original 1.5.7 source ZIP and its Qt Image Formats supplement together contain the eleven archives listed here."
 }
